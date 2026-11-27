@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume · Alex Kim</title>
+<meta name="description" content="Software Engineer building reliable backend and AI systems.">
+<meta name="theme-color" content="#fcfaf6">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta property="og:title" content="Resume · Alex Kim">
+<meta property="og:description" content="Software Engineer building reliable backend and AI systems.">
+<link rel="canonical" href="https://yourdomain.me/resume/">
+<meta property="og:url" content="https://yourdomain.me/resume/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://yourdomain.me/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Alex Kim">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Resume · Alex Kim">
+<meta name="twitter:description" content="Software Engineer building reliable backend and AI systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('theme')==='dark'){document.documentElement.dataset.theme='dark';document.querySelector('meta[name=theme-color]').content='#0d1014'}}catch(e){}</script>
+</head>
+<body>
+<button class="theme-toggle" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg></button>
+<main>
+  <a class="back" href="/">← Alex Kim</a>
+  <h1 class="doc-title">Resume</h1>
+  <p class="doc-meta">Experience · Education · Skills · Awards</p>
+  <aside class="facts">
+    <dl>
+      <dt>Now</dt>
+      <dd>Software Engineer, <a class="ilink" href="https://example.com/" target="_blank" rel="noopener">Example Tech Corp</a> <span class="dim">since Jan 2025</span></dd>
+      <dt>Before</dt>
+      <dd>SWE Intern, <a class="ilink" href="https://example.com/" target="_blank" rel="noopener">Sample Labs</a> <span class="dim">2024</span></dd>
+      <dt>School</dt>
+      <dd>B.S. in Computer Science, Example University <span class="dim">GPA 4.00 / 4.50</span></dd>
+    </dl>
+  </aside>
+  <div class="bio">
+    <div class="cell reveal">
+      <h4>Focus areas</h4>
+      <ul>
+        <li>Asynchronous backend services and reliable data pipelines</li>
+        <li>Observability, CI/CD automation, and latency profiling</li>
+        <li>Practical AI tooling and evaluation harnesses</li>
+      </ul>
+    </div>
+    <div class="cell reveal d1">
+      <h4>Interests</h4>
+      <ul>
+        <li>Shipping fast without sacrificing maintainability</li>
+        <li>Measuring bottlenecks before optimizing</li>
+        <li>Clean, minimal software interfaces</li>
+      </ul>
+    </div>
+  </div>
+  <div class="res-panel reveal"><svg class="doodle doodle-m doodle-star" style="--y:3rem" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path pathLength="1" d="M32 9.6 38.5 24.2 54.4 25.8 42.6 36.5 46 52 32 44.2 18.1 52.2 21.4 36.6 9.6 25.5 25.6 24.1z"/><path pathLength="1" class="f" d="M28.2 31.2v2.2M35.8 31.2v2.2"/><path pathLength="1" class="f" d="M28.6 37c2 1.6 4.8 1.6 6.8 0"/></svg>
+    <div class="res-tabs" role="tablist">
+      <button class="on" role="tab" aria-selected="true" data-tab="experience">Experience</button>
+      <button role="tab" aria-selected="false" data-tab="education">Education</button>
+      <button role="tab" aria-selected="false" data-tab="skills">Skills</button>
+      <button role="tab" aria-selected="false" data-tab="awards">Awards</button>
+      <span class="spacer"></span>
+      <!-- Drop your compiled Resume PDF into assets/Resume.pdf -->
+      <a class="dl" href="/assets/Resume.pdf" target="_blank" rel="noopener" download>Download PDF ↓</a>
+    </div>
+
+    <!-- EXPERIENCE -->
+    <div class="res-tab on" id="tab-experience">
+      <div class="tl">
+        <div class="tl-item">
+          <div class="tl-date">Jan 2025 – Present</div>
+          <div class="tl-title">Software Engineer</div>
+          <div class="tl-org"><a href="https://example.com/" target="_blank" rel="noopener" class="ilink">Example Tech Corp</a> · Seoul, S.Korea</div>
+          <div class="tl-body">
+            <ul>
+              <li>Designed and deployed an asynchronous data ingestion pipeline in Python and FastAPI, reducing end-to-end processing latency by 40% across daily workloads.</li>
+              <li>Built observability dashboards with Prometheus and Grafana to track p95 latency and error budgets, cutting mean time to detection (MTTD) by half.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item past">
+          <div class="tl-date">Jul 2024 – Aug 2024</div>
+          <div class="tl-title">Software Engineer Intern</div>
+          <div class="tl-org"><a href="https://example.com/" target="_blank" rel="noopener" class="ilink">Sample Labs</a> · Seoul, S.Korea</div>
+          <div class="tl-body">
+            <ul>
+              <li>Automated regression testing in GitHub Actions for core API services, increasing test coverage from 52% to 84% prior to release.</li>
+              <li>Collaborated with product and backend engineers to ship a customer-facing analytics endpoint serving 10K+ weekly requests.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="res-tab" id="tab-education">
+      <div class="tl">
+        <div class="tl-item past">
+          <div class="tl-date">2020 – 2025</div>
+          <div class="tl-title">B.S., Computer Science</div>
+          <div class="tl-org">Example University</div>
+          <div class="tl-body">
+            GPA <strong>4.00 / 4.50</strong>
+            <ul>
+              <li>Relevant coursework: Algorithms, Operating Systems, Databases, Machine Learning</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="res-tab" id="tab-skills">
+      <div class="skillgrid">
+        <div class="skillgroup">
+          <h5>Languages</h5>
+          <div class="pills"><span class="pill">Python</span><span class="pill">TypeScript</span><span class="pill">C++</span><span class="pill">SQL</span></div>
+        </div>
+        <div class="skillgroup">
+          <h5>Frameworks &amp; ML</h5>
+          <div class="pills"><span class="pill">PyTorch</span><span class="pill">FastAPI</span><span class="pill">React</span><span class="pill">Node.js</span></div>
+        </div>
+        <div class="skillgroup">
+          <h5>Infrastructure</h5>
+          <div class="pills"><span class="pill">Linux</span><span class="pill">Docker</span><span class="pill">Kubernetes</span><span class="pill">GitHub Actions</span><span class="pill">Grafana</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AWARDS -->
+    <div class="res-tab" id="tab-awards">
+      <div class="awardlist">
+        <div class="awrow">
+          <div class="awyear">2024</div>
+          <div>
+            <div class="awtitle">First Place, Annual Software Engineering Hackathon</div>
+            <div class="awdesc">Seoul, S.Korea</div>
+          </div>
+          <span class="awtag gold">1st place</span>
+        </div>
+        <div class="awrow">
+          <div class="awyear">2023 – 2024</div>
+          <div>
+            <div class="awtitle">Academic Excellence Scholarship</div>
+            <div class="awdesc">Example University</div>
+          </div>
+          <span class="awtag">scholarship</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="page-foot"><span class="clock">Seoul, South Korea</span><button class="robot" type="button" aria-label="Poke the robot"><svg class="doodle doodle-robot" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path pathLength="1" d="M16 9V5.5"/><circle pathLength="1" class="a" cx="16" cy="4" r="1.6"/><path pathLength="1" d="M7.6 9.6c5.6-1 11.2-1.1 16.9.1 1.1 4.7 1.1 9.4-.1 14.2-5.5 1-11.1 1-16.7 0-1.2-4.8-1.2-9.6-.1-14.3z"/><path pathLength="1" d="M5.2 14.5v4.5M26.8 14.5v4.5"/><g class="eyes"><path pathLength="1" class="f" d="M12.3 14.8v2M19.7 14.8v2"/></g><path pathLength="1" class="f" d="M12.6 20.2c2.1 1.5 4.7 1.5 6.8 0"/></svg></button><span class="bubble" role="status"></span></footer>
+</main>
+<script src="/assets/site.js"></script>
+</body>
+</html>
